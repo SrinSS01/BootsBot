@@ -84,9 +84,9 @@ public final class Main extends ListenerAdapter {
                 number = Integer.parseInt(numberString);
             }
             event.reply(bootsUrl.formatted(number)).queue(it -> it.retrieveOriginal().queue(message -> {
-                message.addReaction(Emoji.fromFormatted("<bootsHi:971428204181069834>")).queue();
-                message.addReaction(Emoji.fromFormatted("<fundyLove:971428204130729984>")).queue();
-                message.addReaction(Emoji.fromFormatted("<fundyFeelsGood:760830070842458123>")).queue();
+                message.addReaction(Emoji.fromFormatted("<:bootsHi:971428204181069834>")).queue();
+                message.addReaction(Emoji.fromFormatted("<:fundyLove:971428204130729984>")).queue();
+                message.addReaction(Emoji.fromFormatted("<:fundyFeelsGood:760830070842458123>")).queue();
             }));
         }
     }
